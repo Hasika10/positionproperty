@@ -1,0 +1,14 @@
+@keyframes hash{
+    from{
+        width: 100px;
+    }
+    to{
+        width: 300px;
+    }
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    animation: hash 1s infinite alternate;
+}

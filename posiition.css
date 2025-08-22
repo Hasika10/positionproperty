@@ -1,0 +1,93 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite;
+    position:relative;
+    /* left: 10px; */
+    /* margin-top : 10px;
+    
+} */
+
+/* .con{ */
+    /* position:relative; */
+    /* top: 10px; */
+/* } */
+/* .b{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(217, 58, 58);
+/* } */ 
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .container{ */
+   
+/* } */
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: wheat;
+     /* position: absolute;  */
+    /* position: fixed; */
+    top:30px;
+    left: 30px; 
+    /* margin-top: 30px; */
+
+}
+
+.con{
+    height: 200vh;
+}
+
+.b{
+    width: 100px;
+    height: 100px;
+    background-color:purple;
+    position:sticky;
+    top:opx;
+
+}
+
+.ak{
+    width: 100px;
+    height: 100px;
+}
+.pot{
+    height: 40px;
+    width: 40px;
+    background-color:  rgb(226, 13, 13);
+    border-radius: 30px;
+    position: relative;
+    top: 30px;
+    left: 50px;
+}
+.pot:hover{
+    height: 27px;
+    width: 27px;
+     color: aliceblue;
+}
+
+
+.ton{
+   padding:10px 30px;
+    background-color: aquamarine;
+    border: none;
+    margin: 10px 10px;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+}
+
+
+.ton:hover{
+   padding: 10px 40px;
+}
